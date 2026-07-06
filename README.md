@@ -66,20 +66,7 @@ fun_fact: "I read RFCs for fun and CVEs for breakfast."
 
 <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.gif" width="100%">
 
-## 📊 GitHub Analytics
 
-<div align="center">
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=JATAN-JOT-SHARMA&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00FF9C&icon_color=00FF9C&text_color=c9d1d9"/>
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JATAN-JOT-SHARMA&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00FF9C&text_color=c9d1d9"/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=JATAN-JOT-SHARMA&theme=tokyonight&hide_border=true&background=0D1117&stroke=00FF9C&ring=00FF9C&fire=00FF9C&currStreakLabel=00FF9C"/>
-
-<img src="https://github-profile-trophy.vercel.app/?username=JATAN-JOT-SHARMA&theme=darkhub&no-frame=true&row=1&column=6&margin-w=10"/>
-
-</div>
-
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.gif" width="100%">
 
 ## 🎯 Certifications
 
