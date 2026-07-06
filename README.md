@@ -80,21 +80,6 @@ fun_fact: "I read RFCs for fun and CVEs for breakfast."
 
 </div>
 
-## 🧪 Featured Projects
-
-<div align="center">
-
-<a href="#">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=JATAN-JOT-SHARMA&repo=cloud-siem-detections&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00FF9C&icon_color=00FF9C&text_color=c9d1d9"/>
-</a>
-<a href="#">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=JATAN-JOT-SHARMA&repo=aws-security-automation&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00FF9C&icon_color=00FF9C&text_color=c9d1d9"/>
-</a>
-
-
-</div>
-
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.gif" width="100%">
 
 ## 📈 Activity Graph
 
