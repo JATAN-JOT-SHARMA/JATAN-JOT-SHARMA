@@ -91,8 +91,6 @@ fun_fact: "I read RFCs for fun and CVEs for breakfast."
 <img src="https://img.shields.io/badge/Azure%20Security%20Engineer-0089D6?style=for-the-badge&logo=microsoftazure&logoColor=white"/>
 <img src="https://img.shields.io/badge/CySA%2B-EE0000?style=for-the-badge&logo=comptia&logoColor=white"/>
 
-*(Edit this list to reflect your actual certs — remove/add as needed)*
-
 </div>
 
 ## 🧪 Featured Projects
