@@ -29,56 +29,6 @@ fun_fact: "I read RFCs for fun and CVEs for breakfast."
 
 <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.gif" width="100%">
 
-## 🛡️ Core Arsenal
-
-<div align="center">
-
-### Security & Monitoring
-<img src="https://img.shields.io/badge/Splunk-000000?style=for-the-badge&logo=splunk&logoColor=00FF9C"/>
-<img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white"/>
-<img src="https://img.shields.io/badge/Nmap-000000?style=for-the-badge&logo=nmap&logoColor=00FF9C"/>
-<img src="https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge&logo=metasploit&logoColor=white"/>
-<img src="https://img.shields.io/badge/Burp%20Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white"/>
-<img src="https://img.shields.io/badge/CrowdStrike-E01F27?style=for-the-badge&logo=crowdstrike&logoColor=white"/>
-
-### Cloud Platforms
-<img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=00FF9C"/>
-<img src="https://img.shields.io/badge/Azure-0089D6?style=for-the-badge&logo=microsoftazure&logoColor=white"/>
-<img src="https://img.shields.io/badge/Google%20Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white"/>
-<img src="https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white"/>
-<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
-<img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white"/>
-
-### Languages & Scripting
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=00FF9C"/>
-<img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white"/>
-<img src="https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white"/>
-<img src="https://img.shields.io/badge/YARA-000000?style=for-the-badge&logo=yara&logoColor=00FF9C"/>
-<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white"/>
-
-### Frameworks & Standards
-<img src="https://img.shields.io/badge/MITRE%20ATT%26CK-C8102E?style=for-the-badge&logo=mitre&logoColor=white"/>
-<img src="https://img.shields.io/badge/NIST-232F3E?style=for-the-badge&logo=nist&logoColor=00FF9C"/>
-<img src="https://img.shields.io/badge/ISO%2027001-4B0082?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Zero%20Trust-000000?style=for-the-badge&logo=cloudflare&logoColor=00FF9C"/>
-
-</div>
-
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.gif" width="100%">
-
-
-
-## 🎯 Certifications
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/CompTIA%20Security%2B-EE0000?style=for-the-badge&logo=comptia&logoColor=white"/>
-<img src="https://img.shields.io/badge/AWS%20Certified%20Security-232F3E?style=for-the-badge&logo=amazonaws&logoColor=00FF9C"/>
-<img src="https://img.shields.io/badge/CEH-FF0000?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Azure%20Security%20Engineer-0089D6?style=for-the-badge&logo=microsoftazure&logoColor=white"/>
-<img src="https://img.shields.io/badge/CySA%2B-EE0000?style=for-the-badge&logo=comptia&logoColor=white"/>
-
-</div>
 
 
 ## 📈 Activity Graph
