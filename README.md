@@ -27,6 +27,10 @@ current_mission: "Reduce mean-time-to-detect, one detection rule at a time."
 fun_fact: "I read RFCs for fun and CVEs for breakfast."
 ```
 
+## ⚠️ Disclaimer
+
+All projects are developed for educational purposes, cybersecurity research, and authorized security testing only.
+
 <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.gif" width="100%">
 
 
